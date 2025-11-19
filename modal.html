@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="overlay open" id="overlay" aria-hidden="true">
+        <div class="modal bg-white w-[500px] h-full overflow-scroll rounded-2xl p-10 flex flex-col items-center gap-4" aria-labelledby="modalTitle" tabindex="-1">
+            <button class="absolute close top-10 right-10 scale-[200%]" id="closeModalBtn">&times;</button>
+            <img src="https://i.pravatar.cc/150?img=32" class="w-[110px] rounded-[100%] object-cover">
+            <h2 class="text-2xl" id="modalTitle">Emma Fisher</h2>
+            <h3 class="text-gray-400">Ganitor</h3>
+            <h3>Email: emma.fischer@example.com</h3>
+            <h3>Phone: +44 7312 482910</h3>
+            <div class="flex flex-col w-full items-center gap-4" id="experiences">
+                <h3 class="text-xl self-start">Experiences:</h3>
+                <ol class="list-decimal flex flex-col gap-3">
+                    <li>
+                        <h3>From <strong>2021-03-01</strong> To <strong>2023-07-15</strong></h3>
+                        <h4>company: "PixelForge Studio"</h4>
+                        <h4>description: "Led redesigns for e-commerce platforms, improved user flows, and conducted A/B testing."</h4>
+                    </li>
+                    <li>
+                    <h3>From <strong>2021-03-01</strong> To <strong>2023-07-15</strong></h3>
+                        <h4>company: "PixelForge Studio"</h4>
+                        <h4>description: "Led redesigns for e-commerce platforms, improved user flows, and conducted A/B testing."</h4>
+                    </li>
+                </ol>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
